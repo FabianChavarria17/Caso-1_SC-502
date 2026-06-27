@@ -1,0 +1,159 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  font-size: 16px;
+  background: #f0f2f5;
+  color: #1a1a2e;
+}
+
+header {
+  background: #1a1a2e;
+  color: #fff;
+  padding: 20px 40px;
+}
+
+header h1 {
+  font-size: 1.6rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+main {
+  max-width: 860px;
+  margin: 32px auto;
+  padding: 0 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+/*Secciones*/
+.form-section,
+.table-section,
+.summary-section {
+  background: #fff;
+  border-radius: 8px;
+  padding: 24px 28px;
+  box-shadow: 0 2px 8px rgba(0,0,0,.08);
+}
+
+h2 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 18px;
+  color: #1a1a2e;
+  border-bottom: 2px solid #e0e0e0;
+  padding-bottom: 8px;
+}
+
+/*Formulario*/
+.field-group {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin-bottom: 14px;
+}
+
+label {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #444;
+}
+
+input {
+  padding: 9px 12px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 0.95rem;
+  transition: border-color .2s;
+}
+
+input:focus {
+  outline: none;
+  border-color: #4a6cf7;
+}
+
+button[type="submit"] {
+  margin-top: 6px;
+  padding: 10px 24px;
+  background: #1a1a2e;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: background .2s, transform .1s;
+}
+
+button[type="submit"]:hover {
+  background: #4a6cf7;
+  transform: translateY(-1px);
+}
+
+.error-msg {
+  color: #c0392b;
+  font-size: 0.85rem;
+  min-height: 18px;
+  margin-bottom: 8px;
+}
+
+/* Tabla */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+
+th, td {
+  border: 1px solid #d0d0d0;
+  padding: 10px 14px;
+  text-align: left;
+}
+
+thead {
+  background: #1a1a2e;
+  color: #fff;
+}
+
+tbody tr {
+  transition: background .15s;
+}
+
+tbody tr:hover {
+  background: #eef0fb;
+}
+
+/* Estilos condicionales de nota */
+.nota-alta {
+  color: #1a7a3c;
+  font-weight: 700;
+  background: #eafaf1;
+}
+
+.nota-baja {
+  color: #c0392b;
+  font-weight: 700;
+  background: #fdecea;
+}
+
+/*Resumen */
+.summary-section ul {
+  list-style: none;
+  display: flex;
+  gap: 32px;
+  flex-wrap: wrap;
+}
+
+.summary-section li {
+  font-size: 0.95rem;
+  color: #555;
+}
+
+.summary-section strong {
+  color: #1a1a2e;
+}
